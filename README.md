@@ -5,6 +5,12 @@ Firmware for an ESP32-C3 keypad that sends
 TEXT and MIDI commands over Wi-Fi, and drives output pins (GPO) from buttons or
 from incoming VBAN TEXT commands.
 
+The [GPO demonstrator](https://github.com/BQuiniou/VBAN-Key/wiki#gpo-implementation-demonstrator)
+puts the button and the relay output on one board for convenience only: the
+button sends a `GPO[1] = 0|1;` VBAN TEXT packet over Wi-Fi to the board's own
+address, and the output follows the packet it receives, exactly as it would
+from another board or from Voicemeeter.
+
 - Target: ESP32-C3 SuperMini
 - Framework: ESP-IDF 5.5.x, C99
 - License: MIT — see [LICENSE](LICENSE)
